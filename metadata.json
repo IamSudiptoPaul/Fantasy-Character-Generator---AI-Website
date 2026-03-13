@@ -1,0 +1,6 @@
+
+{
+  "name": "Fantasy Character Generator",
+  "description": "Generate unique fantasy characters with rich lore and high-quality AI-generated portraits using Gemini 3 and Gemini 2.5 Image models.",
+  "requestFramePermissions": []
+}
